@@ -3,25 +3,217 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de privacidad — Hardware Tester</title>
+  <title>Política de Privacidad | Hardware Tester</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1b2230;
+      --muted: #5a657a;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #334155;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 16px 48px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+
+    .updated {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .lang-btn {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 24px 0 8px;
+      color: var(--accent);
+    }
+
+    p, li {
+      margin: 0 0 10px;
+      font-size: 0.98rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
-  <main>
-    <h1>Política de privacidad de Hardware Tester</h1>
-    <p><strong>Última actualización:</strong> 18 de diciembre de 2026</p>
-    <p>Esta política aplica a la aplicación Android <strong>Hardware Tester</strong> (<code>com.manegow.hardwaretester</code>).</p>
+  <main class="container">
+    <header>
+      <div>
+        <h1 id="page-title">Política de privacidad</h1>
+        <p class="updated" id="page-updated">Hardware Tester (com.manegow.hardwaretester) — Última actualización: 18 de diciembre de 2026</p>
+      </div>
+      <button class="lang-btn" id="lang-toggle" type="button">English</button>
+    </header>
 
-    <h2>1. Datos de diagnóstico y hardware</h2>
-    <p>Las pruebas de sensores, pantalla, audio, batería y conectividad se procesan localmente en el dispositivo. No requerimos creación de cuenta ni vendemos datos personales.</p>
+    <!-- ESPAÑOL -->
+    <section id="content-es">
+      <p>
+        Esta política aplica a la aplicación Android <strong>Hardware Tester</strong> (<code>com.manegow.hardwaretester</code>).
+      </p>
 
-    <h2>2. Compras dentro de la app (Google Play Billing)</h2>
-    <p>Las compras (como la eliminación de anuncios) son procesadas directamente por Google Play. La aplicación no almacena números de tarjeta ni credenciales de pago; solo consulta el estado de compra para habilitar o restaurar beneficios.</p>
+      <h2>1. Datos de diagnóstico y hardware</h2>
+      <p>
+        Las pruebas de sensores, pantalla, audio, batería y conectividad se procesan localmente en el dispositivo.
+        No requerimos creación de cuenta ni vendemos datos personales.
+      </p>
 
-    <h2>3. Publicidad y terceros</h2>
-    <p>Si la versión instalada incluye publicidad, el proveedor de anuncios (por ejemplo, Google AdMob) puede procesar identificadores de publicidad o datos técnicos del dispositivo conforme a sus propias políticas. Al adquirir la opción sin anuncios, se deshabilita la carga de anuncios.</p>
+      <h2>2. Compras dentro de la app (Google Play Billing)</h2>
+      <p>
+        Las compras (como la eliminación de anuncios) son procesadas directamente por Google Play.
+        La aplicación no almacena números de tarjeta ni credenciales de pago; solo consulta el estado de compra
+        para habilitar o restaurar beneficios.
+      </p>
 
-    <h2>4. Contacto</h2>
-    <p>Para dudas o solicitudes de privacidad, escribe a: <a href="mailto:orcpower71@gmail.com">soporte@tudominio.com</a>.</p>
+      <h2>3. Publicidad y terceros</h2>
+      <p>
+        Si la versión instalada incluye publicidad, el proveedor de anuncios (por ejemplo, Google AdMob) puede procesar
+        identificadores de publicidad o datos técnicos del dispositivo conforme a sus propias políticas.
+        Al adquirir la opción sin anuncios, se deshabilita la carga de anuncios.
+      </p>
+
+      <h2>4. Contacto</h2>
+      <p>
+        Para dudas o solicitudes de privacidad, escribe a:
+        <a href="mailto:orcpower71@gmail.com">orcpower71@gmail.com</a>.
+      </p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="content-en" class="hidden">
+      <p>
+        This policy applies to the Android application <strong>Hardware Tester</strong> (<code>com.manegow.hardwaretester</code>).
+      </p>
+
+      <h2>1. Diagnostic and Hardware Data</h2>
+      <p>
+        Sensor, display, audio, battery, and connectivity tests are processed locally on the device.
+        We do not require account creation or sell personal data.
+      </p>
+
+      <h2>2. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        Purchases (such as ad removal) are processed directly by Google Play.
+        The app does not store card numbers or payment credentials; it only checks purchase status
+        to enable or restore benefits.
+      </p>
+
+      <h2>3. Advertising and Third Parties</h2>
+      <p>
+        If the installed version includes ads, the ad provider (for example, Google AdMob) may process
+        advertising identifiers or technical device data in accordance with its own policies.
+        Purchasing the ad-free option disables ad loading.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        For privacy questions or requests, write to:
+        <a href="mailto:orcpower71@gmail.com">orcpower71@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Hardware Tester. Todos los derechos reservados / All rights reserved.
+    </footer>
   </main>
+
+  <script>
+    const btn = document.getElementById("lang-toggle");
+    const es = document.getElementById("content-es");
+    const en = document.getElementById("content-en");
+    const title = document.getElementById("page-title");
+    const updated = document.getElementById("page-updated");
+
+    let isSpanish = true;
+    btn.addEventListener("click", () => {
+      isSpanish = !isSpanish;
+      es.classList.toggle("hidden", !isSpanish);
+      en.classList.toggle("hidden", isSpanish);
+      btn.textContent = isSpanish ? "English" : "Español";
+      title.textContent = isSpanish ? "Política de privacidad" : "Privacy Policy";
+      updated.textContent = isSpanish
+        ? "Hardware Tester (com.manegow.hardwaretester) — Última actualización: 18 de diciembre de 2026"
+        : "Hardware Tester (com.manegow.hardwaretester) — Last updated: December 18, 2026";
+      document.documentElement.lang = isSpanish ? "es" : "en";
+    });
+  </script>
 </body>
 </html>
